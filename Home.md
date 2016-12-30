@@ -35,6 +35,7 @@ Welcome to the react-transmission wiki!
 
 ### Extra
 
+- [ ] Final rebase
 - [ ] Basic structure for test
 - [ ] More documentation
 
