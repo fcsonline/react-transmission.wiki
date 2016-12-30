@@ -35,6 +35,7 @@ Welcome to the react-transmission wiki!
 
 ### Extra
 
+- [ ] Keyboard enhancements
 - [ ] Final rebase
 - [ ] Basic structure for test
 - [ ] More documentation
