@@ -26,7 +26,7 @@ Welcome to the react-transmission wiki!
 
 ### About dialog
 
-- [ ] Version generation
+- [X] Version generation
 
 ### Preferences dialog
 
