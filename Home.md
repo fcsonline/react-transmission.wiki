@@ -10,7 +10,7 @@ Welcome to the react-transmission wiki!
 - [ ] Files: collapsable folders
 - [ ] Files: complete details
 - [ ] Files: priority toggles for folders
-- [ ] Trackers: tracker information
+- [X] Trackers: tracker information
 
 ### Torrent detail
 
