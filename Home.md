@@ -31,7 +31,7 @@ Welcome to the react-transmission wiki!
 ### Preferences dialog
 
 - [ ] Peers: Blocklist button
-- [ ] Network: listening port
+- [X] Network: listening port
 - [ ] General review
 
 ### Extra
