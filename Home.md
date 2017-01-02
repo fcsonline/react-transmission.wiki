@@ -20,8 +20,9 @@ Welcome to the react-transmission wiki!
 
 ### Settings menu
 
-- [ ] Total download rate submenu
-- [ ] Total upload rate submenu
+- [X] Total download rate submenu
+- [X] Total upload rate submenu
+- [X] Sort by submenu
 
 ### About dialog
 
