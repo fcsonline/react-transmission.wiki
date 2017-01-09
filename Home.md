@@ -32,4 +32,5 @@ Welcome to the react-transmission wiki!
 - [ ] Final rebase
 - [ ] Basic structure for test
 - [ ] More documentation
+- [ ] IE support
 
