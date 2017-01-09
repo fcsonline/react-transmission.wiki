@@ -3,6 +3,10 @@ Welcome to the react-transmission wiki!
 
 ## Feature parity
 
+### Notifications
+
+- [ ] Notifications [Example](https://github.com/transmission/transmission/blob/master/web/javascript/notifications.js)
+
 ### Inspector
 
 - [ ] Files: treeview
@@ -10,28 +14,15 @@ Welcome to the react-transmission wiki!
 - [ ] Files: collapsable folders
 - [ ] Files: complete details
 - [ ] Files: priority toggles for folders
-- [X] Trackers: tracker information
 
 ### Torrent detail
 
-- [ ] Action button on the right
-- [ ] Set location
 - [ ] Rename
-
-### Settings menu
-
-- [X] Total download rate submenu
-- [X] Total upload rate submenu
-- [X] Sort by submenu
-
-### About dialog
-
-- [X] Version generation
 
 ### Preferences dialog
 
 - [ ] Peers: Blocklist button
-- [X] Network: listening port
+- [ ] Fix scheduled toggler
 - [ ] General review
 
 ### Extra
