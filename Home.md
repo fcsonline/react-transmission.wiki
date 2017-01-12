@@ -3,10 +3,6 @@ Welcome to the react-transmission wiki!
 
 ## Feature parity
 
-### Notifications
-
-- [ ] Notifications [Example](https://github.com/transmission/transmission/blob/master/web/javascript/notifications.js) and [react-web-notification](https://github.com/georgeOsdDev/react-web-notification)
-
 ### Inspector
 
 - [ ] Files: treeview
