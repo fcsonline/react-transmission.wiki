@@ -11,10 +11,6 @@ Welcome to the react-transmission wiki!
 - [ ] Files: complete details
 - [ ] Files: priority toggles for folders
 
-### Torrent detail
-
-- [ ] Rename
-
 ### Preferences dialog
 
 - [ ] Peers: Blocklist button
