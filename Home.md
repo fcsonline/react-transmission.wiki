@@ -21,6 +21,8 @@ Welcome to the react-transmission wiki!
 
 - [ ] I18n. [Example](https://medium.freecodecamp.com/internationalization-in-react-7264738274a0#.j7cgkei3v)
 - [ ] Keyboard enhancements
+- [ ] Unit testing
+- [ ] Add Travis
 - [ ] Final rebase
 - [ ] Basic structure for test
 - [ ] More documentation
